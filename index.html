@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Theatre BD — Bangladesh’s Stage: Troupes, Plays, Halls &amp; History</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <div>
+        <p class="eyebrow" id="eyebrow">BANGLADESH &middot; GROUP THEATRE &middot; EST. 1795</p>
+        <h1 id="app-title">Theatre BD</h1>
+        <p class="tagline" id="tagline"></p>
+      </div>
+      <button id="lang-btn" class="lang-btn" type="button">বাংলা</button>
+    </div>
+    <div class="stats" id="stats-grid"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="intro-sec">
+    <h2 id="intro-title"></h2>
+    <p class="sub" id="intro-sub"></p>
+  </section>
+
+  <section id="troupes-sec">
+    <h2 id="troupes-title"></h2>
+    <p class="sub" id="troupes-sub"></p>
+    <div class="toolbar">
+      <input id="troupe-search" type="search" placeholder="Search troupes, plays, people…">
+      <div class="chips" id="era-chips"></div>
+      <button type="button" class="chip" id="fav-only-btn">Favourites only</button>
+    </div>
+    <div class="work-list" id="troupes-list"></div>
+  </section>
+
+  <section id="plays-sec">
+    <h2 id="plays-title"></h2>
+    <p class="sub" id="plays-sub"></p>
+    <div class="toolbar">
+      <input id="plays-search" type="search" placeholder="Search plays…">
+      <div class="chips" id="theme-chips"></div>
+    </div>
+    <div class="work-list" id="plays-list"></div>
+  </section>
+
+  <section id="venues-sec">
+    <h2 id="venues-title"></h2>
+    <p class="sub" id="venues-sub"></p>
+    <div class="work-list" id="venues-list"></div>
+  </section>
+
+  <section id="timeline-sec">
+    <h2 id="timeline-title"></h2>
+    <ol class="timeline" id="timeline-list"></ol>
+  </section>
+
+  <section id="visit-sec">
+    <h2 id="visit-title"></h2>
+    <p class="sub" id="visit-sub"></p>
+    <div class="planner">
+      <div class="planner-bar"><div class="planner-fill" id="visit-fill"></div></div>
+      <p class="planner-status" id="visit-status"></p>
+      <h3 id="visit-h"></h3>
+      <ul class="check-list" id="visit-list"></ul>
+      <h3 id="log-h"></h3>
+      <div class="log-form">
+        <select id="log-play"></select>
+        <label><span id="log-date-label"></span> <input type="date" id="log-date"></label>
+        <input type="text" id="log-note" maxlength="120" placeholder="Note…">
+        <button type="button" class="btn small" id="log-add"></button>
+      </div>
+      <ul class="log-list" id="log-list"></ul>
+      <p class="data-msg" id="log-msg"></p>
+    </div>
+  </section>
+
+  <section id="quiz-sec">
+    <h2 id="quiz-title"></h2>
+    <p class="sub"><span id="quiz-best-label"></span>: <strong id="quiz-best">0 / 10</strong></p>
+    <div class="quiz-box" id="quiz-box"></div>
+  </section>
+
+  <section id="gloss-sec">
+    <h2 id="gloss-title"></h2>
+    <input id="gloss-search" type="search" placeholder="Search terms…">
+    <div class="gloss-list" id="glossary-list"></div>
+  </section>
+
+  <section id="data-sec">
+    <h2 id="data-title"></h2>
+    <div class="data-row">
+      <button id="export-btn" class="btn" type="button">Export JSON</button>
+      <button id="import-btn" class="btn" type="button">Import JSON</button>
+      <button id="erase-btn" class="btn danger" type="button">Erase all data</button>
+      <input id="import-file" type="file" accept="application/json" hidden>
+    </div>
+    <p class="data-msg" id="data-msg"></p>
+  </section>
+
+  <section id="sources-sec">
+    <h2 id="sources-title"></h2>
+    <p class="sources" id="sources-text"></p>
+  </section>
+</main>
+
+<footer class="wrap"><p id="footer-text"></p></footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
